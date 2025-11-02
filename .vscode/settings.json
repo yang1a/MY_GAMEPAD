@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "led.h": "c",
+        "main.h": "c",
+        "sys.h": "c",
+        "adc.h": "c",
+        "uart1.h": "c",
+        "stdio.h": "c",
+        "delay.h": "c"
+    }
+}
